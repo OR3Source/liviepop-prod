@@ -2,7 +2,7 @@
 -- PostgreSQL database dump
 --
 
-\restrict ZzeSjsr3eWh1qU6Xvf0Pd6yXcq9BvRi8G7Gcww6MRdLdwm4Jso29SizKEFkCwrL
+\restrict SSKCeuENYnPhShEJSJ6dPwIP3hgGh1cUOIJd8djvgz674PKNQWazLFNRnhZKW3n
 
 -- Dumped from database version 17.6
 -- Dumped by pg_dump version 17.12 (Ubuntu 17.12-1.pgdg24.04+1)
@@ -24,8 +24,8 @@ SET row_security = off;
 --
 
 COPY public.users (id, username, display_name, total_points, current_streak, longest_streak, last_completed_date, games_played, games_won, created_at, updated_at, email) FROM stdin;
-72c1e6dc-36e2-4ac3-95a2-4684695d317a	flowersnvitriol	flowersnvitriol	247.5	0	3	2026-06-14	6	6	2026-06-10 14:04:50.630402+00	2026-12-15 05:00:00.321229+00	allysonsmith7771@gmail.com
-a474ea97-dbe0-4255-9b76-5bc6fc3414f4	cultrodrigo	cultrodrigo	270.0	0	3	2026-06-07	5	5	2026-06-01 23:17:36.038153+00	2026-12-15 05:00:00.321229+00	test@liviepop.com
+72c1e6dc-36e2-4ac3-95a2-4684695d317a	flowersnvitriol	flowersnvitriol	247.5	0	3	2026-06-14	6	6	2026-06-10 14:04:50.630402+00	2026-12-16 05:00:00.381566+00	allysonsmith7771@gmail.com
+a474ea97-dbe0-4255-9b76-5bc6fc3414f4	cultrodrigo	cultrodrigo	270.0	0	3	2026-06-07	5	5	2026-06-01 23:17:36.038153+00	2026-12-16 05:00:00.381566+00	test@liviepop.com
 \.
 
 
@@ -33,5 +33,5 @@ a474ea97-dbe0-4255-9b76-5bc6fc3414f4	cultrodrigo	cultrodrigo	270.0	0	3	2026-06-0
 -- PostgreSQL database dump complete
 --
 
-\unrestrict ZzeSjsr3eWh1qU6Xvf0Pd6yXcq9BvRi8G7Gcww6MRdLdwm4Jso29SizKEFkCwrL
+\unrestrict SSKCeuENYnPhShEJSJ6dPwIP3hgGh1cUOIJd8djvgz674PKNQWazLFNRnhZKW3n
 
